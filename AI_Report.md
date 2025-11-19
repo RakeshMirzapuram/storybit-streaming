@@ -19,7 +19,9 @@
 
 ## Deployment
 - **Live Site:** [https://storybit-streaming.vercel.app](https://storybit-streaming.vercel.app)  
-- **GitHub Repo:** [https://github.com/Gopichandbalyapelli/storybit-streaming](https://github.com/Gopichandbalyapelli/storybit-streaming)
+- **GitHub Repo:** [https://github.com/RakeshMirzapuram
+/storybit-streaming](https://github.com/RakeshMirzapuram
+/storybit-streaming)
 
 ## Notes
 The project logic and structure were implemented manually after understanding each suggestion.

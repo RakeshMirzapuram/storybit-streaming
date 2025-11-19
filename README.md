@@ -19,4 +19,6 @@ See [AI_Report.md](./AI_Report.md) for details on AI tool usage.
 
 ## 🔗 Links
 - **Live App:** [https://storybit-streaming.vercel.app](https://storybit-streaming.vercel.app)  
-- **GitHub:** [https://github.com/Gopichandbalyapelli/storybit-streaming](https://github.com/Gopichandbalyapelli/storybit-streaming)
+- **GitHub:** [https://github.com/RakeshMirzapuram
+/storybit-streaming](https://github.com/RakeshMirzapuram
+/storybit-streaming)
